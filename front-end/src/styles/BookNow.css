@@ -1,0 +1,283 @@
+/* BookNow.css */
+.book-now-page {
+  font-family: 'Roboto', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.book-now-page h1 {
+  font-size: 2.8rem;
+  color: #ffc107;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  position: relative;
+  animation: slideIn 0.5s ease-in;
+}
+
+.book-now-page h1::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background-color: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.booking-section {
+  max-width: 800px;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.8s ease-in;
+}
+
+.booking-item {
+  margin-bottom: 2rem;
+}
+
+.booking-item label {
+  font-size: 1.2rem;
+  color: #fff;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.date-picker, .time-picker {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  -webkit-appearance: none; /* Remove default dropdown arrow */
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2012%2012%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M6%209L1%204H11L6%209Z%22%20fill%3D%22%23ffc107%22/%3E%3C/svg%3E');
+  background-repeat: no-repeat;
+  background-position: right 0.8rem center;
+  background-size: 12px;
+}
+
+.date-picker:focus, .time-picker:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.date-picker::placeholder, .time-picker::placeholder {
+  color: #bbb;
+}
+
+.time-picker option {
+  background-color: #333;
+  color: #fff;
+}
+
+.ticket-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ticket-options div {
+  flex: 1 1 200px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.ticket-options input {
+  width: 60px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  text-align: center;
+}
+
+.ticket-options input:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.seat-map {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  background-color: #444;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.seat:hover {
+  background-color: #666;
+  transform: scale(1.1);
+}
+
+.seat.selected {
+  background-color: #ffc107;
+  color: #1a1a1a;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+}
+
+.seat.box {
+  background-color: #5d4037;
+}
+
+.seat.box.selected {
+  background-color: #ff8f00;
+  color: #1a1a1a;
+  box-shadow: 0 0 8px rgba(255, 143, 0, 0.6);
+}
+
+.seat.vip {
+  background-color: #4a4a00;
+}
+
+.seat.vip.selected {
+  background-color: #ffeb3b;
+  color: #1a1a1a;
+  box-shadow: 0 0 8px rgba(255, 235, 59, 0.6);
+}
+
+.screen {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background-color: #fff;
+  color: #1a1a1a;
+  font-weight: bold;
+  border-radius: 5px;
+  animation: pulse 2s infinite;
+}
+
+.proceed-btn {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ffc107;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  animation: fadeIn 1s ease-in 0.7s backwards;
+}
+
+.proceed-btn:hover {
+  background-color: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.4);
+}
+
+.proceed-btn:active {
+  transform: translateY(0);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .book-now-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .booking-section {
+    padding: 1.5rem;
+  }
+
+  .ticket-options div {
+    flex: 1 1 100%;
+  }
+
+  .seat {
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .book-now-page {
+    padding: 1rem;
+  }
+
+  .book-now-page h1 {
+    font-size: 1.8rem;
+  }
+
+  .booking-section {
+    padding: 1rem;
+  }
+
+  .seat {
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 0.6rem;
+  }
+
+  .proceed-btn {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}
+.seat.booked {
+  background-color: #888;
+  cursor: not-allowed;
+  pointer-events: none;
+  color: white;
+}
+

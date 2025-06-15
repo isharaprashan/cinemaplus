@@ -1,0 +1,142 @@
+/* BookSummary.css */
+.summary-page {
+  font-family: 'Roboto', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-page h1 {
+  font-size: 2.8rem;
+  color: #ffc107;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  position: relative;
+  animation: slideIn 0.5s ease-in;
+}
+
+.summary-page h1::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background-color: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.summary-card {
+  max-width: 600px;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.8s ease-in;
+  transition: transform 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+}
+
+.summary-card p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  animation: fadeIn 1s ease-in 0.3s backwards;
+}
+
+.summary-card strong {
+  color: #fff;
+}
+
+.paynow-btn {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 2rem auto 0;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ffc107;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  animation: fadeIn 1s ease-in 0.7s backwards;
+}
+
+.paynow-btn:hover {
+  background-color: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.4);
+}
+
+.paynow-btn:active {
+  transform: translateY(0);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .summary-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .summary-card {
+    padding: 1.5rem;
+  }
+
+  .summary-card p {
+    font-size: 1rem;
+  }
+
+  .paynow-btn {
+    font-size: 1.1rem;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-page {
+    padding: 1rem;
+  }
+
+  .summary-page h1 {
+    font-size: 1.8rem;
+  }
+
+  .summary-card {
+    padding: 1rem;
+  }
+
+  .summary-card p {
+    font-size: 0.9rem;
+  }
+
+  .paynow-btn {
+    font-size: 1rem;
+    padding: 0.8rem;
+    max-width: 100%;
+  }
+}

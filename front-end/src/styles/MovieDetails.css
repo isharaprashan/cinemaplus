@@ -1,0 +1,188 @@
+/* MovieDetails.css */
+.movie-details-page {
+  font-family: 'Roboto', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.details-card {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.8s ease-in;
+  transition: transform 0.3s ease;
+}
+
+.details-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster {
+  width: 40%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.movie-poster:hover {
+  transform: scale(1.05);
+}
+
+.info {
+  padding: 2rem;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.info h1 {
+  font-size: 2.5rem;
+  color: #ffc107;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  animation: slideIn 0.5s ease-in;
+}
+
+.info h1::after {
+  content: '';
+  width: 50px;
+  height: 3px;
+  background-color: #ffc107;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.info p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  animation: fadeIn 1s ease-in 0.3s backwards;
+}
+
+.info strong {
+  color: #fff;
+}
+
+.info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.info ul li {
+  font-size: 1rem;
+  color: #ccc;
+  margin: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+  animation: fadeIn 1s ease-in 0.5s backwards;
+}
+
+.info ul li::before {
+  content: '🎟️';
+  position: absolute;
+  left: 0;
+  color: #ffc107;
+}
+
+.book-btn {
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ffc107;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  align-self: flex-start;
+  animation: fadeIn 1s ease-in 0.7s backwards;
+}
+
+.book-btn:hover {
+  background-color: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.4);
+}
+
+.book-btn:active {
+  transform: translateY(0);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .details-card {
+    flex-direction: column;
+  }
+
+  .movie-poster {
+    width: 100%;
+    height: 400px;
+  }
+
+  .info {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .info h1 {
+    font-size: 2rem;
+  }
+
+  .info p, .info ul li {
+    font-size: 1rem;
+  }
+
+  .book-btn {
+    font-size: 1.1rem;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-details-page {
+    padding: 1rem;
+  }
+
+  .info h1 {
+    font-size: 1.8rem;
+  }
+
+  .movie-poster {
+    height: 300px;
+  }
+
+  .info p, .info ul li {
+    font-size: 0.9rem;
+  }
+
+  .book-btn {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}

@@ -1,0 +1,54 @@
+/* Sidebar.css */
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #111;
+    color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 30px 20px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  .sidebar-title {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #facc15;
+    text-align: center;
+  }
+  
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .sidebar-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .sidebar-nav a:hover {
+    color: #facc15;
+  }
+  
+  .logout-btn {
+    margin-top: 30px;
+    background-color: #f87171;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .logout-btn:hover {
+    background-color: #ef4444;
+  }
+  

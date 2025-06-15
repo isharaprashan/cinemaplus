@@ -1,0 +1,61 @@
+.my-bookings-page {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #facc15; /* yellow-400 */
+}
+
+.info-msg {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-top: 40px;
+}
+
+.booking-table-container {
+  overflow-x: auto;
+}
+
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background-color: #1f1f1f;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.booking-table th,
+.booking-table td {
+  padding: 12px 16px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.booking-table th {
+  background-color: #333;
+  color: #facc15;
+}
+
+.booking-table tr:hover {
+  background-color: #2a2a2a;
+}
+.cancel-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.cancel-btn:hover {
+  background-color: #b91c1c;
+}

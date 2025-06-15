@@ -1,0 +1,150 @@
+/* whychooseus.css */
+.why-choose-us-section {
+  font-family: 'Roboto', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 80vh; /* Adjusted to fit content without Footer */
+  padding: 4rem 2rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.why-choose-us-section h2 {
+  font-size: 2.8rem;
+  color: #ffc107;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  position: relative;
+  animation: slideDown 0.5s ease-in;
+}
+
+.why-choose-us-section h2::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background-color: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.why-choose-us-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-choose-us-card {
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  padding: 2rem;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  transform: translateX(0);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.why-choose-us-card h3 {
+  font-size: 1.5rem;
+  color: #ffc107;
+  margin-bottom: 1rem;
+}
+
+.why-choose-us-card p {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+.in-view .why-choose-us-card:nth-child(1) {
+  animation: slideInLeft 0.6s ease forwards 0.2s;
+}
+
+.in-view .why-choose-us-card:nth-child(2) {
+  animation: fadeIn 0.6s ease forwards 0.4s;
+}
+
+.in-view .why-choose-us-card:nth-child(3) {
+  animation: slideInRight 0.6s ease forwards 0.6s;
+}
+
+/* Animations */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .why-choose-us-section {
+    padding: 2rem 1rem;
+  }
+
+  .why-choose-us-section h2 {
+    font-size: 2.2rem;
+  }
+
+  .why-choose-us-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-choose-us-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-choose-us-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .why-choose-us-card {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,181 @@
+/* hero.css */
+.hero {
+  font-family: 'Roboto', sans-serif;
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  animation: fadeSlide 30s infinite; /* 6s per image x 5 transitions */
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8));
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  animation: fadeInUp 1s ease-in;
+}
+
+.hero-overlay h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ffc107;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.typing {
+  display: inline-block;
+  position: relative;
+}
+
+.typing::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #fff;
+  animation: typing 6s steps(19, end) infinite; /* 19 steps for 19 characters */
+}
+
+
+
+@keyframes typing {
+  0% { width: 0; }
+  50% { width: 100%; } /* Type out over 3 seconds */
+  83.33% { width: 100%; } /* Hold for 1 second */
+  100% { width: 0; } /* Clear over 2 seconds */
+}
+
+@keyframes blink {
+  50% { border-right: 2px solid transparent; }
+  51% { border-right: 2px solid #ffc107; }
+  100% { border-right: 2px solid #ffc107; }
+}
+
+.hero-overlay p {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 2rem;
+  animation: fadeIn 1s ease-in 0.5s backwards;
+}
+
+.book-now-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ffc107;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  animation: bounceIn 1s ease-in 1s backwards;
+}
+
+.book-now-btn:hover {
+  background-color: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.5);
+}
+
+.book-now-btn:active {
+  transform: translateY(0);
+}
+
+/* Animations for slideshow */
+@keyframes fadeSlide {
+  0% { background-image: url('/images/hero1.jpg'); }
+  20% { background-image: url('/images/hero2.jpg'); }
+  40% { background-image: url('/images/hero3.jpg'); }
+  50% { background-image: url('/images/hero4.jpg'); }
+  60% { background-image: url('/images/hero5.jpg'); }
+  70% { background-image: url('/images/hero6.jpg'); }
+  80% { background-image: url('/images/hero7.jpg'); }
+  100% { background-image: url('/images/hero8.jpg'); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.5); }
+  70% { opacity: 1; transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-overlay {
+    padding: 2rem 1rem;
+    height: 70vh;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1.2rem;
+  }
+
+  .book-now-btn {
+    font-size: 1.1rem;
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-overlay {
+    padding: 1.5rem 0.5rem;
+    height: 60vh;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .book-now-btn {
+    font-size: 1rem;
+    padding: 0.7rem 1.2rem;
+  }
+}
