@@ -16,6 +16,13 @@ body {
   padding: 20px;
 }
 
+.admin-auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
 /* Form styling */
 .auth-form {
   background-color: #222;
@@ -26,6 +33,12 @@ body {
   max-width: 400px;
   color: #fff;
   text-align: center;
+}
+
+/* Logo */
+.auth-logo {
+  width: 100px;
+  margin-bottom: 20px;
 }
 
 /* Form fields */
@@ -89,7 +102,14 @@ body {
 }
 
 /* Heading style */
-.auth-form h1 {
-  margin-bottom: 30px;
+.auth-form h2 {
+  margin-bottom: 20px;
   color: #facc15;
+}
+
+/* Auth message */
+.auth-message {
+  margin-top: 16px;
+  color: #f87171; /* red-400 */
+  font-size: 14px;
 }

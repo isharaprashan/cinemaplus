@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate, Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "../styles/AdminAuth.css";
 
@@ -24,6 +24,7 @@ const AdminLogin = () => {
   return (
     <div className="admin-auth-container">
       <form className="auth-form" onSubmit={handleSubmit}>
+        <img src="/logo.png" alt="CinemaPlus Logo" className="auth-logo" />
         <h2>Admin Login</h2>
         <input type="email" name="email" placeholder="Email" onChange={handleChange} required />
         <input type="password" name="password" placeholder="Password" onChange={handleChange} required />

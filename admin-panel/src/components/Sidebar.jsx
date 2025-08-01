@@ -6,7 +6,7 @@ const Sidebar = () => {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    // You can clear auth tokens here if you're using them
+    
     navigate("/admin/login");
   };
 

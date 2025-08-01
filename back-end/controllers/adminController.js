@@ -1,8 +1,4 @@
-// No need to import bcrypt or db
-// const bcrypt = require('bcryptjs');
-// const db = require('../db');
 
-// Login Admin (Hardcoded)
 exports.loginAdmin = (req, res) => {
   const { email, password } = req.body;
 

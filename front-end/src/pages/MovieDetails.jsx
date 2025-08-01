@@ -1,16 +1,35 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import "../styles/MovieDetails.css";
 
 const MovieDetails = () => {
   const { state } = useLocation();
   const navigate = useNavigate();
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [showLoginMessage, setShowLoginMessage] = useState(false);
 
   const movie = state?.movie;
+
+  
+  useEffect(() => {
+    const auth = localStorage.getItem("isAuthenticated");
+    if (auth === "true") {
+      setIsAuthenticated(true);
+    }
+  }, []);
 
   if (!movie) {
     return <div className="movie-details-page">Movie not found!</div>;
   }
+
+  const handleBookNow = () => {
+    if (isAuthenticated) {
+      navigate("/book-now", { state: { movie } });
+    } else {
+      setShowLoginMessage(true);
+      setTimeout(() => setShowLoginMessage(false), 3000); // Auto-hide message after 3s
+    }
+  };
 
   return (
     <div className="movie-details-page">
@@ -32,9 +51,15 @@ const MovieDetails = () => {
             <li>VIP: Rs.{movie.ticketVIP}</li>
             <li>Box: Rs.{movie.ticketBox}</li>
           </ul>
-          <button className="book-btn" onClick={() => navigate("/book-now", { state: { movie } })}>
+
+          <button className="book-btn" onClick={handleBookNow}>
             Book Now
           </button>
+
+          {/* Login Alert */}
+          {showLoginMessage && (
+            <p className="login-warning">⚠️ Please login to book tickets.</p>
+          )}
         </div>
       </div>
     </div>

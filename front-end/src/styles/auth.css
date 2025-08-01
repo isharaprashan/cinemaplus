@@ -175,3 +175,7 @@
     font-size: 0.9rem;
   }
 }
+/* Make login form a bit wider */
+.login-form-wide {
+  max-width: 480px;
+}

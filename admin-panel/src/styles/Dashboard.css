@@ -49,3 +49,9 @@
   margin: 5px 0;
   font-size: 14px;
 }
+.dashboard-logo {
+  width: 250px;
+  height: auto;
+  margin-top: 20px;
+  filter: drop-shadow(0 0 8px rgba(255, 204, 0, 0.3));
+}

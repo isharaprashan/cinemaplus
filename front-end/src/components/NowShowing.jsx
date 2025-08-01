@@ -2,12 +2,12 @@ import React from "react";
 import "../styles/nowshowing.css";
 
 const movies = [
-  { title: "Blade Runner 2045", image: "/images/movie1.jpg" },
-  { title: "Oppenheimer", image: "/images/movie2.jpg" },
-  { title: "Star Wars", image: "/images/movie3.jpg" },
-  { title: "Annette", image: "/images/movie4.jpg" },
-  { title: "Sulthan", image: "/images/movie5.jpg" },
-  { title: "Space", image: "/images/movie6.jpg" },
+  { title: "Karate Kid: Legends", image: "/images/karate.jfif" },
+  { title: "Mission: Impossible – The Final Reckoning", image: "/images/mis.jfif" },
+  { title: "Retro", image: "/images/retro.jpg" },
+  { title: "Final Destination - Bloodlines", image: "/images/final.jpg" },
+  { title: "දේවි කුසුමාසන", image: "/images/devi.jpg" },
+  { title: "වාලම්පුරි", image: "/images/walampuri.jpg" },
 
 ];
 
